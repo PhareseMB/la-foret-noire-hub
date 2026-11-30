@@ -1,6 +1,14 @@
 // ⚙️ Modifiez ici vos liens. Un lien vide ('') masque le bouton.
 export const links = [
   {
+    id: 'facebook',
+    label: 'Facebook',
+    sub: 'Suivez notre page',
+    url: 'https://www.facebook.com/share/19wScCBbCs/?mibextid=wwXIfr',
+    color: '#1877F2',
+    gradient: 'linear-gradient(135deg, #1877F2 0%, #0a4fb5 100%)',
+  },
+  {
     id: 'whatsapp',
     label: 'WhatsApp',
     sub: 'Rejoindre notre chaîne',
@@ -15,14 +23,6 @@ export const links = [
     url: 'https://www.instagram.com/laforetnoire.gabon',
     color: '#E1306C',
     gradient: 'linear-gradient(135deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%)',
-  },
-  {
-    id: 'facebook',
-    label: 'Facebook',
-    sub: 'Suivez notre page',
-    url: '', // TODO : collez ici l'URL de votre page Facebook
-    color: '#1877F2',
-    gradient: 'linear-gradient(135deg, #1877F2 0%, #0a4fb5 100%)',
   },
   {
     id: 'tiktok',

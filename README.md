@@ -7,7 +7,7 @@ npm run dev
 ```
 
 ## Modifier les liens
-Tout est dans `src/links.js` (un lien vide masque le bouton — pensez à ajouter l'URL Facebook).
+Tout est dans `src/links.js` (un lien vide masque le bouton).
 
 ## Déployer sur Vercel
 Option A — en ligne de commande :
